@@ -1,0 +1,2 @@
+# EduAI
+EduAI is an AI-powered adaptive learning mobile application built using Flutter. It helps students enhance productivity through personalized study plans, AI-based notes summarization, flashcard and quiz generation, and focus tracking with a built-in Pomodoro timer. The app also includes performance analytics and profile management, using local storage for offline functionality and integrating AI via REST APIs for intelligent learning support. 
